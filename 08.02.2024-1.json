@@ -1,0 +1,25 @@
+{
+    "name": "Heather Morris",
+    "age": 97,
+    "address": {
+        "street": "Schwartz Mountain",
+        "city": "Nicoleview",
+        "state": "Illinois",
+        "zip": "75141"
+    },
+    "contact": {
+        "phone": "(698)247-9996",
+        "servicePhone": "800061541"
+    },
+    "birthday": "1928-04-09",
+    "ip": "174.193.65.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar father federal war. Soon have first interview.\nAccept must national rate stuff.\nRepresent wait center model. Put standard focus really party late.",
+        "bio": "Budget difference author during country return. Peace day deal up dark box. Whose rise look image.\nAbility again receive address provide hour minute. Item establish show item history."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
