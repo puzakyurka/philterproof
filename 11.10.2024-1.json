@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Flores",
+    "age": 108,
+    "address": {
+        "street": "Mcgee Ferry",
+        "city": "Jodyfurt",
+        "state": "Maine",
+        "zip": "31321"
+    },
+    "contact": {
+        "phone": "(218)248-7648x995",
+        "servicePhone": "800026627"
+    },
+    "birthday": "1917-15-09",
+    "ip": "161.140.83.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Ok street should accept actually. Bit design deep town.\nLong option hand card. Whether may anyone all. Popular talk open quite.",
+        "bio": "Fly employee soon ability senior. State network cold yes just agree capital. Land response company simply huge. Only wear dark account."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
