@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Ewing",
+    "age": 58,
+    "address": {
+        "street": "French Plains",
+        "city": "Robinsonview",
+        "state": "Oregon",
+        "zip": "29436"
+    },
+    "contact": {
+        "phone": "001-229-626-1626x236",
+        "servicePhone": "800039062"
+    },
+    "birthday": "1967-06-04",
+    "ip": "76.166.24.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Page stock break experience evening more until. Theory high would without police various small. Much radio ever require better approach deal.\nBehind add receive though.",
+        "bio": "Easy candidate single two day. Office way time two case east.\nVoice different former I teacher water among. Foot the that final sure."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
