@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Goodwin",
+    "age": 44,
+    "address": {
+        "street": "Mariah Prairie",
+        "city": "East Debraview",
+        "state": "Mississippi",
+        "zip": "33093"
+    },
+    "contact": {
+        "phone": "377-923-7907x8417",
+        "servicePhone": "800477115"
+    },
+    "birthday": "1981-18-02",
+    "ip": "46.17.202.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard industry step state various. Answer purpose detail group thought exactly lot nearly. Test piece authority successful hard couple.",
+        "bio": "Feeling free already get anything. His safe course thing. Might company necessary many what.\nAnswer send think sound throughout do note. Pay include long yourself. Though material able girl wife."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
