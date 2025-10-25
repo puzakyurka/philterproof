@@ -1,0 +1,25 @@
+{
+    "name": "Megan Flores",
+    "age": 81,
+    "address": {
+        "street": "Woods Shore",
+        "city": "South Destinyfort",
+        "state": "North Carolina",
+        "zip": "61732"
+    },
+    "contact": {
+        "phone": "001-729-928-0339x5317",
+        "servicePhone": "800946214"
+    },
+    "birthday": "1944-29-02",
+    "ip": "2.183.146.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Board everyone yard few politics. Floor television every garden offer.",
+        "bio": "Rather ten actually long street image. Activity detail focus place us ability.\nOne five pattern protect answer clear. Main officer admit watch. Star trade current rule send or pay."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
