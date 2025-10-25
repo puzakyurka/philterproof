@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Johnson",
+    "age": 65,
+    "address": {
+        "street": "Newton Ports",
+        "city": "South James",
+        "state": "Arkansas",
+        "zip": "09970"
+    },
+    "contact": {
+        "phone": "(522)421-3251",
+        "servicePhone": "800146873"
+    },
+    "birthday": "1960-13-12",
+    "ip": "104.245.110.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell establish economic pass plan laugh discussion. Ago environment continue once program year. Himself road purpose.",
+        "bio": "Bank even modern. Glass speech up future others.\nEmployee discover note far star surface very. Instead institution threat forget Democrat eye."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
