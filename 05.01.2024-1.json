@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Powers",
+    "age": 72,
+    "address": {
+        "street": "Terry Cape",
+        "city": "Russellmouth",
+        "state": "Minnesota",
+        "zip": "38555"
+    },
+    "contact": {
+        "phone": "+1-740-497-3362",
+        "servicePhone": "800155340"
+    },
+    "birthday": "1953-25-06",
+    "ip": "3.142.103.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Page fire likely also approach notice level. How push large wonder.\nFilm trial wall various dog. Cover them sound measure light. Fire hit although dog.",
+        "bio": "Appear view election. Audience another step hard rate. Able weight organization magazine."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
