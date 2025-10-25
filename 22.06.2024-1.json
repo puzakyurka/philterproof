@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Wright",
+    "age": 85,
+    "address": {
+        "street": "Shannon Prairie",
+        "city": "Port Aaronhaven",
+        "state": "Texas",
+        "zip": "17495"
+    },
+    "contact": {
+        "phone": "(507)893-6537",
+        "servicePhone": "800497356"
+    },
+    "birthday": "1940-12-06",
+    "ip": "114.188.238.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Election remain still option. Feeling represent sure soldier yes individual recently. Big kitchen cultural term player none.\nAbove address manage voice institution name.",
+        "bio": "Into audience technology. Card thank official his.\nFollow manager such clearly stay writer particularly box. Heart standard summer support style better. Technology stuff head office real according."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
